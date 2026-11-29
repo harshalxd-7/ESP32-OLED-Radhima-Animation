@@ -30,16 +30,14 @@ Install the following libraries through Arduino IDE Library Manager:
 
 ## Pin Connections
 
-Connect the SSD1306 SPI OLED display to the ESP32 as follows:
-
-    OLED        ESP32
-    -----------------
-    SCK   ----  GPIO 18
-    MISO  ----  GPIO 19
-    MOSI  ----  GPIO 23
-    DC    ----  GPIO 16
-    RESET ----  GPIO 5
-    CS    ----  GPIO 17
+| OLED / SPI | ESP32 GPIO |
+| --- | --- |
+| SCK | 18 |
+| MISO | 19 |
+| MOSI | 23 |
+| DC | 16 |
+| RESET | 5 |
+| CS | 17 |
 
 Installation
 
