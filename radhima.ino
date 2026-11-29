@@ -1,9 +1,8 @@
 // ============================================================
-//                    GSNCREATIONS
+//                    techycodez 
 // ============================================================
-// YouTube  : www.youtube.com/@GSNcreation07
 //
-// About GSNCREATIONS:
+// About :techycodez
 // We create Arduino & ESP32 based electronics projects,
 // OLED animations, mini games, IoT projects, sensors,
 // robotics, DIY circuits and creative embedded systems.
@@ -12,7 +11,7 @@
 // tutorials and experiments to help makers and electronics
 // enthusiasts learn and build their own projects.
 //
-// Follow GSNCREATIONS for more:
+// Follow techycodez for more:
 // ✓ ESP32 Projects
 // ✓ Arduino Projects
 // ✓ OLED Animations
@@ -72,8 +71,8 @@ void loop() {
 //                    CONNECT WITH US
 // ============================================================
 //
-// Instagram : @GSNCREATIONS
-// YouTube   : www.youtube.com/@GSNcreation07
+// Instagram : @techycodez
+// YouTube   : https://youtube.com/@harshalzgaming
 //
 // Have a doubt about this project?
 // Need help with the circuit, code or connections?
@@ -84,7 +83,7 @@ void loop() {
 //
 // ============================================================
 //                 THANK YOU FOR SUPPORTING
-//                     GSNCREATIONS ❤️
+//                       techycodez ❤️
 // ============================================================
 //
 // Keep Creating • Keep Learning • Keep Innovating
